@@ -4,6 +4,7 @@ import os from 'node:os';
 import { pathToFileURL } from 'node:url';
 import ejs from 'ejs';
 import puppeteer from 'puppeteer-core';
+import { searchPublicHistory } from './search-public-history.mjs';
 
 const user = '3210448723';
 const templateDir = path.resolve(process.env.METRICS_TEMPLATE_DIR || '.metrics-source/source/templates/classic');
@@ -33,19 +34,6 @@ async function request(url, authenticated = true) {
   }
 }
 
-async function search(type) {
-  const items = [];
-  for (let page = 1; page <= 10; page++) {
-    const query = new URLSearchParams({ q: `is:${type} author:${user} is:public`, per_page: '100', page: String(page), sort: 'created', order: 'asc' });
-    const data = await (await request(`https://api.github.com/search/issues?${query}`)).json();
-    if (data.incomplete_results) throw new Error('Incomplete GitHub search result');
-    items.push(...data.items);
-    if (items.length === data.total_count) return items;
-    if (!data.items.length) break;
-  }
-  throw new Error('GitHub search did not return the complete public history');
-}
-
 async function load() {
   if (process.env.PROFILE_DATA_DIR) {
     const dir = process.env.PROFILE_DATA_DIR;
@@ -54,7 +42,7 @@ async function load() {
     if (prs.items.length !== prs.total_count || issues.items.length !== issues.total_count) throw new Error('Incomplete local preview data');
     return [prs.items, issues.items];
   }
-  return Promise.all([search('pr'), search('issue')]);
+  return Promise.all(['pr', 'issue'].map(type => searchPublicHistory(type, user, { request })));
 }
 
 function aggregate(prs, issues) {

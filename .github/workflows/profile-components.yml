@@ -8,7 +8,8 @@ on:
       - .github/workflows/profile-components.yml
       - package.json
       - package-lock.json
-      - scripts/update-community.mjs
+      - scripts/**
+      - test/**
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
@@ -62,6 +63,9 @@ jobs:
 
       - name: Install the template runtime
         run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Test public history pagination
+        run: npm test
 
       - name: Refresh public contributions with Metrics templates
         env:

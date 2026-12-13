@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "render:community": "node scripts/update-community.mjs"
+    "render:community": "node scripts/update-community.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "ejs": "3.1.10",
