@@ -1734,7 +1734,7 @@
             </div>
           
             <div class="organization contribution  ">
-              <img class="organization avatar" src="data:image/png;base64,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" width="16" height="16" />
+              <img class="organization avatar" src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIACAAIAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APVdQvV06wlu2iklWMAlI8bjyB3IHfPWq+k69p2tIxs7gGRP9ZC/yyJ9VPP49KuzQpcQSQyrujkUoy+oIwa8NvoIb7Vro+W0piikOFJUzOowWVgCApODg4zn1NcSV2djdlc9a1XxEdP1FLOCzN04i86YLIFZUzgbRj5jweMjp15rWs7uC/s4rq2kEkMq7kYdxXi9uDol1BeW1u1u0qF3tTlirFiAOgGOMdSRtOec1ueHvFTaLqrJe/udLvZSdjf8u8hySw/2SevpnPrldbD05bnp00qwxF334HHyIWP5AE143Z6dY3GhTQSJIL60mUNIqOBGo4Ynk9Ttxxn8Onq+tXtjYaZJNqGDD0VNgdnbqAq9zxn8M9q8qPiC+kv7i6sY4YrecBHtpVLjK9PMzyTjjII7DoKCeppXdvZWOmNBcRTpqZnJ43AlCvckkMSecgA+vcnl7i3ZQ0hgcMwKI00u4gkdh2wOSa7yw1C58SxRwz/ZFdDhgbaT5Tjs4cj8Dj8aw9cg+yXCqQZAeCzoFL89FQfdXjqcA89etTfUq2h//9k=" width="16" height="16" />
               <span class="name">@S2thend/cursor-history</span>
               
               
@@ -1790,21 +1790,21 @@
               </mask>
               <rect mask="url(#issues-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
               
-                <rect mask="url(#issues-bar)" x="0" y="0" width="40.74074074074074" height="8" fill="#238636"/>
+                <rect mask="url(#issues-bar)" x="0" y="0" width="42.30769230769231" height="8" fill="#238636"/>
               
-                <rect mask="url(#issues-bar)" x="40.74074074074074" y="0" width="0" height="8" fill="#56d364"/>
+                <rect mask="url(#issues-bar)" x="42.30769230769231" y="0" width="0" height="8" fill="#56d364"/>
               
-                <rect mask="url(#issues-bar)" x="40.74074074074074" y="0" width="0" height="8" fill="#8B949E"/>
+                <rect mask="url(#issues-bar)" x="42.30769230769231" y="0" width="0" height="8" fill="#8B949E"/>
               
-                <rect mask="url(#issues-bar)" x="40.74074074074074" y="0" width="0" height="8" fill="#c9d1d9"/>
+                <rect mask="url(#issues-bar)" x="42.30769230769231" y="0" width="0" height="8" fill="#c9d1d9"/>
               
-                <rect mask="url(#issues-bar)" x="40.74074074074074" y="0" width="162.96296296296296" height="8" fill="#8957e5"/>
+                <rect mask="url(#issues-bar)" x="42.30769230769231" y="0" width="160.76923076923077" height="8" fill="#8957e5"/>
               
-                <rect mask="url(#issues-bar)" x="203.7037037037037" y="0" width="0" height="8" fill="#d2a8ff"/>
+                <rect mask="url(#issues-bar)" x="203.0769230769231" y="0" width="0" height="8" fill="#d2a8ff"/>
               
-                <rect mask="url(#issues-bar)" x="203.7037037037037" y="0" width="16.296296296296294" height="8" fill="#8B949E"/>
+                <rect mask="url(#issues-bar)" x="203.0769230769231" y="0" width="16.923076923076923" height="8" fill="#8B949E"/>
               
-                <rect mask="url(#issues-bar)" x="220" y="0" width="0" height="8" fill="#c9d1d9"/>
+                <rect mask="url(#issues-bar)" x="220.00000000000003" y="0" width="0" height="8" fill="#c9d1d9"/>
               
             </svg>
             
@@ -1815,7 +1815,7 @@
               </div>
               <div class="field">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill="#8957e5" d="M11.28 6.78a.75.75 0 00-1.06-1.06L7.25 8.69 5.78 7.22a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l3.5-3.5z"></path><path fill="#8957e5" fill-rule="evenodd" d="M16 8A8 8 0 110 8a8 8 0 0116 0zm-1.5 0a6.5 6.5 0 11-13 0 6.5 6.5 0 0113 0z"></path></svg>
-                <span class="no-wrap">20 <small>closed</small></span>
+                <span class="no-wrap">19 <small>closed</small></span>
               </div>
               <div class="field">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16"><path fill="#8B949E" d="M6.749.097a8.054 8.054 0 012.502 0 .75.75 0 11-.233 1.482 6.554 6.554 0 00-2.036 0A.75.75 0 016.749.097zM4.345 1.693A.75.75 0 014.18 2.74a6.542 6.542 0 00-1.44 1.44.75.75 0 01-1.212-.883 8.042 8.042 0 011.769-1.77.75.75 0 011.048.166zm7.31 0a.75.75 0 011.048-.165 8.04 8.04 0 011.77 1.769.75.75 0 11-1.214.883 6.542 6.542 0 00-1.439-1.44.75.75 0 01-.165-1.047zM.955 6.125a.75.75 0 01.624.857 6.554 6.554 0 000 2.036.75.75 0 01-1.482.233 8.054 8.054 0 010-2.502.75.75 0 01.858-.624zm14.09 0a.75.75 0 01.858.624 8.057 8.057 0 010 2.502.75.75 0 01-1.482-.233 6.55 6.55 0 000-2.036.75.75 0 01.624-.857zm-13.352 5.53a.75.75 0 011.048.165 6.542 6.542 0 001.439 1.44.75.75 0 01-.883 1.212 8.04 8.04 0 01-1.77-1.769.75.75 0 01.166-1.048zm12.614 0a.75.75 0 01.165 1.048 8.038 8.038 0 01-1.769 1.77.75.75 0 11-.883-1.214 6.543 6.543 0 001.44-1.439.75.75 0 011.047-.165zm-8.182 3.39a.75.75 0 01.857-.624 6.55 6.55 0 002.036 0 .75.75 0 01.233 1.482 8.057 8.057 0 01-2.502 0 .75.75 0 01-.624-.858z"></path></svg>
